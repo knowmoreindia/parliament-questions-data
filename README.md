@@ -10,7 +10,7 @@ Every question MPs asked ministers in the Lok Sabha from 1999 to 2026: who asked
 | --- | ---: | --- | --- |
 | questions | 3,93,520 | 1999-11-29 to 2026-08-12 | `data/questions/` (6 files) |
 | members-ls18 | 545 |  | `data/members_ls18.csv` |
-| questions-text | 2,77,293 |  | release |
+| questions-text | 3,58,793 |  | release |
 
 ## Files
 
@@ -49,14 +49,14 @@ questions.groupby("ministry").size().sort_values(ascending=False).head(10)
 
 ## How to cite
 
-Know More India, *Lok Sabha questions*, version 2026-11-26, https://github.com/knowmoreindia/parliament-questions-data. Licensed CC BY 4.0.
+Know More India, *Lok Sabha questions*, version 2026-12-05, https://github.com/knowmoreindia/parliament-questions-data. Licensed CC BY 4.0.
 
 ```bibtex
 @misc{knowmoreindia_parliament_questions,
   author = {{Know More India}},
   title = {Lok Sabha questions},
   year = {2026},
-  version = {2026-11-26},
+  version = {2026-12-05},
   howpublished = {\url{https://github.com/knowmoreindia/parliament-questions-data}}
 }
 ```
