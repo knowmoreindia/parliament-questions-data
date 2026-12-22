@@ -2,13 +2,13 @@
 
 Every question MPs asked ministers in the Lok Sabha from 1999 to 2026: who asked, which ministry answered, the subject, the date, and links to the full question and answer.
 
-3,93,513 questions.
+3,93,763 questions.
 
 ## At a glance
 
 | Table | Rows | Period | Where |
 | --- | ---: | --- | --- |
-| questions | 3,93,520 | 1999-11-29 to 2026-08-12 | `data/questions/` (6 files) |
+| questions | 3,93,772 | 1999-11-29 to 2026-12-21 | `data/questions/` (6 files) |
 | members-ls18 | 545 |  | `data/members_ls18.csv` |
 | questions-text | 3,58,793 |  | release |
 
@@ -26,7 +26,7 @@ Every question MPs asked ministers in the Lok Sabha from 1999 to 2026: who asked
 | 15 | 2009 to 2014 | 79,400 |
 | 16 | 2014 to 2019 | 79,149 |
 | 17 | 2019 to 2024 | 60,549 |
-| 18 | 2024 to 2026 | 34,720 |
+| 18 | 2024 to 2026 | 34,970 |
 
 The [release](https://github.com/knowmoreindia/parliament-questions-data/releases/latest) has `questions-ls<NN>.csv.gz`: the same rows with the full question and answer text, up to the 17th Lok Sabha. For the 18th, the text is only in the linked PDF and Word files.
 
@@ -49,14 +49,14 @@ questions.groupby("ministry").size().sort_values(ascending=False).head(10)
 
 ## How to cite
 
-Know More India, *Lok Sabha questions*, version 2026-12-20, https://github.com/knowmoreindia/parliament-questions-data. Licensed CC BY 4.0.
+Know More India, *Lok Sabha questions*, version 2026-12-22, https://github.com/knowmoreindia/parliament-questions-data. Licensed CC BY 4.0.
 
 ```bibtex
 @misc{knowmoreindia_parliament_questions,
   author = {{Know More India}},
   title = {Lok Sabha questions},
   year = {2026},
-  version = {2026-12-20},
+  version = {2026-12-22},
   howpublished = {\url{https://github.com/knowmoreindia/parliament-questions-data}}
 }
 ```
